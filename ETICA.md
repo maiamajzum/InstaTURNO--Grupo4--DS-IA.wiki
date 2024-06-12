@@ -6,9 +6,9 @@
 > 
 > Córdoba Data Solutions
 > 
-> - **Socios:** Jorge Eduardo Paredes, Marcos Gabriel Frites Debenedetti, Maia Majzum
-> - **CEO:** Matias Alejandro Astorga De Giusti
-> - **Empleados:** Jonathan Eduardo Guillén (Desarrollador), Mariana Andrea Alcalde (Administradora de Bases de Datos)
+> - **Socios:** Marcos Gabriel Frites Debenedetti, Maia Majzum.
+> - **CEO:** Matias Alejandro Astorga De Giusti.
+> - **Empleados:** Jorge Eduardo Paredes, (Desarrollador), Mariana Andrea Alcalde (Administradora de Bases de Datos).
 > - **Contrato:** El contrato incluye cláusulas de confidencialidad, propiedad intelectual y responsabilidades de cada miembro.
  
 **2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.**
